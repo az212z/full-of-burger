@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>فُل أوف برقر | برقر جورميه فاخر في الرياض — FULL OF BURGER</title>
+<meta name="description" content="فُل أوف برقر (FULL OF BURGER) في الرياض: برقر لحم واغيو، دجاج مقرمش، بطاطس وصوصات خاصة وحلويات. تقييم 4.6 على خرائط قوقل. احجز طاولتك أو اطلب الآن." />
+<meta name="theme-color" content="#0E0C0B" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant" />
+<meta property="og:locale" content="ar_SA" />
+<meta property="og:site_name" content="FULL OF BURGER" />
+<meta property="og:title" content="فُل أوف برقر | برقر جورميه فاخر في الرياض" />
+<meta property="og:description" content="برقر لحم واغيو، دجاج مقرمش، بطاطس وصوصات خاصة. تقييم 4.6 على خرائط قوقل في الرياض." />
+<meta property="og:image" content="https://az212z.github.io/full-of-burger/assets/img/fob-7.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="فُل أوف برقر | برقر جورميه فاخر في الرياض" />
+<meta name="twitter:description" content="برقر لحم واغيو، دجاج مقرمش، بطاطس وصوصات خاصة. تقييم 4.6 على خرائط قوقل." />
+<meta name="twitter:image" content="https://az212z.github.io/full-of-burger/assets/img/fob-7.jpg" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Reem+Kufi:wght@600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+
+<!-- JSON-LD Restaurant -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "FULL OF BURGER",
+  "alternateName": "فُل أوف برقر",
+  "servesCuisine": ["Burger", "American", "Fast Food"],
+  "image": "https://az212z.github.io/full-of-burger/assets/img/fob-7.jpg",
+  "url": "https://az212z.github.io/full-of-burger/",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "الرياض",
+    "addressRegion": "منطقة الرياض",
+    "addressCountry": "SA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "3435",
+    "bestRating": "5"
+  },
+  "hasMenu": "https://az212z.github.io/full-of-burger/#menu",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "13:00",
+    "closes": "02:00"
+  }]
+}
+</script>
+</head>
+<body>
+
+<!-- ====================== NAV ====================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#" aria-label="فُل أوف برقر — الرئيسية">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#1F1814"/>
+        <path d="M14 27c0-9 8-15 18-15s18 6 18 15Z" fill="#E8852A"/>
+        <circle cx="26" cy="20" r="1.4" fill="#FBE8C8"/><circle cx="33" cy="17.5" r="1.4" fill="#FBE8C8"/><circle cx="40" cy="20" r="1.4" fill="#FBE8C8"/>
+        <path d="M13 30c3-2.4 5 1 8-1s5 1 8-1 5 1 8-1 5 1 8-1 4 1.6 6 .4v3H13Z" fill="#6FA84B"/>
+        <rect x="13" y="33" width="38" height="7" rx="3.5" fill="#7A3E22"/>
+        <path d="M14 40h36l-6 5H20Z" fill="#F2B233"/>
+        <path d="M15 46h34c0 5-7 8-17 8s-17-3-17-8Z" fill="#C9701F"/>
+      </svg>
+      <span class="brand__txt"><b>فُل أوف برقر</b><span>FULL OF BURGER</span></span>
+    </a>
+
+    <nav class="nav__links" aria-label="التنقل الرئيسي">
+      <a href="#menu">القائمة</a>
+      <a href="#story">قصتنا</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#reserve">احجز / اطلب</a>
+      <a href="#location">الموقع</a>
+    </nav>
+
+    <div class="nav__cta">
+      <a class="btn btn--primary" href="#reserve">
+        احجز طاولة
+        <span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+      </a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- full-screen mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="قائمة التنقل">
+  <div class="mobile-menu__top">
+    <span class="brand"><span class="brand__txt"><b>فُل أوف برقر</b><span>FULL OF BURGER</span></span></span>
+    <button class="mobile-menu__close" id="menuClose" aria-label="إغلاق القائمة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav aria-label="التنقل للجوال">
+    <a href="#menu">القائمة</a>
+    <a href="#story">قصتنا</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#reserve">احجز / اطلب</a>
+    <a href="#location">الموقع</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--primary btn--block" href="#reserve">احجز طاولتك الآن</a>
+    <a class="btn btn--ghost btn--block" href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener">الموقع على الخريطة</a>
+  </div>
+</div>
+
+<main>
+<!-- ====================== HERO ====================== -->
+<section class="hero" id="top">
+  <div class="hero__bg"><img src="assets/img/fob-7.jpg" alt="برقر مزدوج بالجبن من فُل أوف برقر على لوح خشبي" fetchpriority="high" width="1600" height="1067" /></div>
+  <div class="hero__scrim"></div>
+
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <span class="eyebrow reveal">برقر جورميه · الرياض</span>
+      <h1 class="reveal" data-d="1">مو مجرد برقر،<br><span class="em">طبقات</span> تُبنى أمام <span class="gold">عينك</span>.</h1>
+      <p class="hero__sub reveal" data-d="2">لحم واغيو طازج، خبز بريوش محمّص، وصوصات خاصة تصنع الفرق. كل طبق يُجهّز بعناية ليوصلك «فُل أوف».</p>
+      <div class="hero__cta reveal" data-d="3">
+        <a class="btn btn--primary" href="#reserve">
+          احجز أو اطلب
+          <span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="btn btn--ghost" href="#menu">استعرض القائمة</a>
+      </div>
+      <div class="hero__rate reveal" data-d="3">
+        <span class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+        </span>
+        <span><b style="color:var(--ink)">4.6</b> · تقييم 3,435 زائر على خرائط قوقل</span>
+      </div>
+    </div>
+
+    <!-- ===== SIGNATURE: BURGER STACK STAGE ===== -->
+    <div class="stack-stage" id="stackStage" aria-hidden="true">
+      <div class="stack-glow"></div>
+      <div class="stack">
+        <!-- steam -->
+        <div class="steam"><span></span><span></span><span></span></div>
+
+        <!-- layers: SVG shapes, absolutely positioned. --x = entry side, --y = final stacked offset, --d = delay -->
+        <!-- top bun (with sesame) -->
+        <svg class="layer sesame" style="--x:120px; --y:0px; --d:.62s; width:96%; top:2%;" viewBox="0 0 320 120" aria-hidden="true">
+          <path d="M10 110C10 50 70 14 160 14s150 36 150 96Z" fill="#E8852A"/>
+          <path d="M10 110C10 56 70 22 160 22s150 34 150 88Z" fill="#F0973C"/>
+          <circle cx="120" cy="58" r="5" fill="#FBE8C8"/><circle cx="160" cy="46" r="5" fill="#FBE8C8"/>
+          <circle cx="200" cy="58" r="5" fill="#FBE8C8"/><circle cx="142" cy="72" r="4.5" fill="#FBE8C8"/>
+          <circle cx="182" cy="72" r="4.5" fill="#FBE8C8"/>
+        </svg>
+        <!-- tomato -->
+        <svg class="layer" style="--x:-130px; --y:64px; --d:.50s; width:88%; top:0;" viewBox="0 0 320 40" aria-hidden="true">
+          <path d="M14 20c0-9 64-14 146-14s146 5 146 14-64 14-146 14S14 29 14 20Z" fill="#C9461E"/>
+          <ellipse cx="160" cy="20" rx="120" ry="9" fill="#E0563A"/>
+        </svg>
+        <!-- lettuce -->
+        <svg class="layer" style="--x:140px; --y:108px; --d:.38s; width:100%; top:0;" viewBox="0 0 340 44" aria-hidden="true">
+          <path d="M8 26c14-14 26 8 44-4s28 10 46-2 30 10 48-2 30 10 48-2 28 8 44-2 26 12 38 2v18H8Z" fill="#6FA84B"/>
+          <path d="M8 26c14-12 26 6 44-4s28 8 46-2 30 8 48-2 30 8 48-2 28 6 44-2 26 10 38 2" fill="none" stroke="#86C25E" stroke-width="3"/>
+        </svg>
+        <!-- cheese -->
+        <svg class="layer" style="--x:-120px; --y:150px; --d:.26s; width:92%; top:0;" viewBox="0 0 320 56" aria-hidden="true">
+          <path d="M16 6h288l-30 44H46Z" fill="#F2B233"/>
+          <path d="M16 6h288l-30 44H46Z" fill="none" stroke="#FFC95A" stroke-width="3"/>
+        </svg>
+        <!-- patty -->
+        <svg class="layer" style="--x:130px; --y:188px; --d:.14s; width:96%; top:0;" viewBox="0 0 320 60" aria-hidden="true">
+          <rect x="8" y="8" width="304" height="44" rx="22" fill="#7A3E22"/>
+          <rect x="8" y="8" width="304" height="20" rx="10" fill="#8C4A2A"/>
+        </svg>
+        <!-- bottom bun -->
+        <svg class="layer" style="--x:-120px; --y:236px; --d:0s; width:90%; top:0;" viewBox="0 0 320 56" aria-hidden="true">
+          <path d="M16 8h288c0 26-58 40-144 40S16 34 16 8Z" fill="#C9701F"/>
+          <path d="M16 8h288c0 14-58 22-144 22S16 22 16 8Z" fill="#D9822A"/>
+        </svg>
+      </div>
+      <div class="plate"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== TRUST BAR ====================== -->
+<section class="trust" aria-label="مؤشرات الثقة">
+  <div class="container trust__inner">
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+      <span><b>4.6 / 5</b> تقييم على خرائط قوقل</span>
+    </div>
+    <span class="trust__sep" aria-hidden="true"></span>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 11a4 4 0 1 0-8 0M4 21v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/><circle cx="12" cy="7" r="0"/></svg>
+      <span><b>+3,435</b> زائر سعيد</span>
+    </div>
+    <span class="trust__sep" aria-hidden="true"></span>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 11h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M5 11v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      <span><b>لحم طازج</b> يوميًا</span>
+    </div>
+    <span class="trust__sep" aria-hidden="true"></span>
+    <div class="trust__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <span><b>Not your average burger</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== MENU / DISHES ====================== -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">القائمة</span>
+      <h2>أصناف تستحق الزيارة</h2>
+      <p>كل صنف يُحضّر بمكوّنات مختارة وصوصاتنا الخاصة. الأسعار حسب القائمة داخل الفرع وتطبيقات التوصيل.</p>
+    </div>
+
+    <div class="dishes__grid">
+      <article class="dish reveal" data-d="1">
+        <div class="dish__media"><img src="assets/img/fob-7.jpg" alt="برقر لحم مزدوج بالجبن الذائب والطماطم والخس" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">الأكثر طلبًا</span>
+          <h3>برقر لحم واغيو</h3>
+          <p>لحم واغيو عصيري، جبن ذائب، وصوص فُل أوف الخاص داخل خبز بريوش محمّص.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-d="2">
+        <div class="dish__media"><img src="assets/img/fob-9.jpg" alt="برقر دجاج مقرمش مع الجبن والخس وبطاطس مقلية" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">مقرمش</span>
+          <h3>دجاج مقرمش</h3>
+          <p>صدر دجاج مقرمش بطبقة ذهبية، جبن وخس طازج وصوص أبيض كريمي.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-d="3">
+        <div class="dish__media"><img src="assets/img/fob-3.jpg" alt="وجبة برقر مع بطاطس وصوص خاص على طاولة المطعم" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">جانبي مميّز</span>
+          <h3>بطاطس وصوصات خاصة</h3>
+          <p>بطاطس مقرمشة مغطّاة بالجبن وصوصاتنا الخاصة — الجانب الذي يكمل الوجبة.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-d="1">
+        <div class="dish__media"><img src="assets/img/fob-5.jpg" alt="برقر مقطوع يُظهر طبقات اللحم والجبن داخل غلاف فُل أوف" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">توقيع الشيف</span>
+          <h3>سماش برقر</h3>
+          <p>قرص لحم مضغوط على الحرارة لقشرة كراميلية، مع جبن وخس مفروم وصوص متوازن.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-d="2">
+        <div class="dish__media"><img src="assets/img/fob-10.jpg" alt="عدة قطع برقر بالجبن وبذور السمسم على صينية" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">للمشاركة</span>
+          <h3>تشكيلة المجموعة</h3>
+          <p>تشكيلة برقر متنوعة بحجم مثالي للمشاركة مع الأصدقاء والعائلة.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+
+      <article class="dish reveal" data-d="3">
+        <div class="dish__media"><img src="assets/img/fob-8.jpg" alt="أجواء صالة مطعم فُل أوف برقر مع لوحة نيون" loading="lazy" decoding="async" width="800" height="600" /></div>
+        <div class="dish__body">
+          <span class="dish__tag">حلويات</span>
+          <h3>حلويات اليوم</h3>
+          <p>اختم وجبتك بحلى اليوم الطازج. اسأل عن الأصناف المتوفرة عند الطلب.</p>
+          <span class="dish__price">حسب القائمة</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="cats reveal">
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> برقر لحم</span>
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> دجاج مقرمش</span>
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> جانبيات</span>
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> صوصات خاصة</span>
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> حلويات</span>
+      <span class="cat-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg> مشروبات</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== STORY ====================== -->
+<section class="section story" id="story">
+  <div class="container story__grid">
+    <div class="story__media reveal">
+      <img src="assets/img/fob-6.jpg" alt="واجهة مطعم فُل أوف برقر المضاءة بالنيون" loading="lazy" decoding="async" width="800" height="1000" />
+      <div class="badge"><b>FULL OF</b><span>تجربة برقر مختلفة في الرياض</span></div>
+    </div>
+    <div class="story__copy reveal" data-d="1">
+      <span class="eyebrow">قصتنا</span>
+      <h2>برقر يُبنى بشغف، طبقة فوق طبقة</h2>
+      <p>بدأنا بفكرة بسيطة: برقر يستحق وقفة. لحم طازج يُجهّز يوميًا، خبز يُحمّص لحظة الطلب، وصوصات نطوّرها بأنفسنا حتى توصلك بأفضل صورة. النتيجة طبق متكامل تشعر معه أنك فعلًا «فُل أوف».</p>
+      <ul class="story__points">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><b>لحم طازج يوميًا</b><p>نختار اللحم بعناية ونجهّزه في نفس اليوم — بلا تجميد طويل.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><b>صوصات من مطبخنا</b><p>صوص فُل أوف الخاص وتشكيلة صوصات تصنع طعمنا المميّز.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><b>أجواء عصرية</b><p>صالة مريحة بإضاءة دافئة، مناسبة للقاءات الأصدقاء والعائلة.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== GALLERY ====================== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">المعرض</span>
+      <h2>لمحات من فُل أوف</h2>
+      <p>صور حقيقية من أطباقنا وأجواء الفرع. اضغط أي صورة لعرضها بحجم أكبر.</p>
+    </div>
+    <div class="gallery__grid" id="gallery-grid">
+      <button class="gallery__item wide tall" data-full="assets/img/fob-7.jpg"><img src="assets/img/fob-7.jpg" alt="برقر لحم مزدوج بالجبن من فُل أوف برقر" loading="lazy" decoding="async" width="800" height="600" /></button>
+      <button class="gallery__item" data-full="assets/img/fob-9.jpg"><img src="assets/img/fob-9.jpg" alt="برقر دجاج مقرمش مع بطاطس" loading="lazy" decoding="async" width="400" height="300" /></button>
+      <button class="gallery__item" data-full="assets/img/fob-5.jpg"><img src="assets/img/fob-5.jpg" alt="برقر مقطوع يُظهر طبقاته" loading="lazy" decoding="async" width="400" height="300" /></button>
+      <button class="gallery__item wide" data-full="assets/img/fob-3.jpg"><img src="assets/img/fob-3.jpg" alt="وجبة برقر وبطاطس على طاولة المطعم" loading="lazy" decoding="async" width="800" height="300" /></button>
+      <button class="gallery__item" data-full="assets/img/fob-10.jpg"><img src="assets/img/fob-10.jpg" alt="عدة قطع برقر بالجبن على صينية" loading="lazy" decoding="async" width="400" height="300" /></button>
+      <button class="gallery__item" data-full="assets/img/fob-8.jpg"><img src="assets/img/fob-8.jpg" alt="صالة المطعم مع لوحة نيون Not your average burger" loading="lazy" decoding="async" width="400" height="300" /></button>
+      <button class="gallery__item wide" data-full="assets/img/fob-6.jpg"><img src="assets/img/fob-6.jpg" alt="واجهة المطعم المضاءة بالنيون" loading="lazy" decoding="async" width="800" height="300" /></button>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== RESERVE / ORDER FORM ====================== -->
+<section class="section reserve" id="reserve">
+  <div class="container reserve__grid">
+    <div class="reserve__aside reveal">
+      <span class="eyebrow">احجز / اطلب</span>
+      <h2>احجز طاولتك أو جهّز طلبك</h2>
+      <p>عبّئ التفاصيل وسنجهّز لك ملخّصًا واضحًا للحجز أو الطلب. هذا نموذج تجريبي للعرض — يصلك ملخّص فوري ويُحفظ في متصفحك.</p>
+      <div class="reserve__note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <p>هذا الفرع بدون رقم هاتف عام منشور حاليًا. عند تسليم الموقع للمالك، يُضاف رقم واتساب/هاتف فعلي ليصبح الإرسال مباشرًا. النموذج الآن للعرض فقط.</p>
+      </div>
+    </div>
+
+    <form class="form reveal" data-d="1" id="reserveForm" novalidate>
+      <div class="seg" role="radiogroup" aria-label="نوع الطلب" style="margin-bottom:var(--s-5)">
+        <input type="radio" name="kind" id="k-table" value="حجز طاولة" checked />
+        <label for="k-table">حجز طاولة</label>
+        <input type="radio" name="kind" id="k-order" value="طلب مسبق" />
+        <label for="k-order">طلب مسبق</label>
+      </div>
+
+      <div class="form__row">
+        <div class="field">
+          <label for="name">الاسم <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="مثال: محمد العتيبي" required />
+          <span class="err" id="err-name" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="phone">الجوال <span class="req" aria-hidden="true">*</span></label>
+          <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" required />
+          <span class="err" id="err-phone" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="form__row">
+        <div class="field">
+          <label for="guests">عدد الضيوف / الطلب <span class="req" aria-hidden="true">*</span></label>
+          <select id="guests" name="guests" required>
+            <option value="">اختر…</option>
+            <option>شخص واحد</option><option>شخصان</option><option>3 – 4 أشخاص</option>
+            <option>5 – 6 أشخاص</option><option>أكثر من 6</option>
+          </select>
+          <span class="err" id="err-guests" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="date">التاريخ والوقت <span class="req" aria-hidden="true">*</span></label>
+          <input type="datetime-local" id="date" name="date" required />
+          <span class="err" id="err-date" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="notes">ملاحظات (اختياري)</label>
+        <textarea id="notes" name="notes" placeholder="مثال: طاولة بجانب النافذة، أو أصناف معيّنة في الطلب…"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+        أرسل الطلب
+        <span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ====================== LOCATION ====================== -->
+<section class="section" id="location">
+  <div class="container loc__grid">
+    <div class="loc__card reveal">
+      <span class="eyebrow">الموقع وأوقات العمل</span>
+      <h2 style="font-size:clamp(26px,4vw,38px); margin-top:var(--s-3)">تفضّل بزيارتنا</h2>
+      <div class="loc__row" style="margin-top:var(--s-5)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><b>العنوان</b><p>الرياض، المملكة العربية السعودية</p></div>
+      </div>
+      <div class="loc__row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div><b>أوقات العمل</b><p>يوميًا من 1:00 ظهرًا حتى 2:00 صباحًا</p></div>
+      </div>
+      <div class="loc__row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+        <div><b>التقييم</b><p>4.6 على خرائط قوقل من 3,435 تقييم</p></div>
+      </div>
+      <a class="btn btn--gold" style="margin-top:var(--s-5)" href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener">
+        افتح الموقع على خرائط قوقل
+        <span class="btn__ico" style="background:rgba(0,0,0,.18)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+      </a>
+    </div>
+
+    <a class="loc__map reveal" data-d="1" href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener" aria-label="افتح موقع فُل أوف برقر على خرائط قوقل">
+      <img src="assets/img/fob-1.jpg" alt="واجهة مطعم فُل أوف برقر ليلًا" loading="lazy" decoding="async" width="800" height="800" />
+      <span class="btn btn--primary map-cta">الاتجاهات على الخريطة</span>
+    </a>
+  </div>
+</section>
+
+<!-- ====================== FINAL CTA ====================== -->
+<section class="section final">
+  <div class="container">
+    <span class="eyebrow reveal" style="justify-content:center">جاهز للتجربة؟</span>
+    <h2 class="reveal" data-d="1">برقر يستحق الزيارة، بانتظارك</h2>
+    <p class="reveal" data-d="2">احجز طاولتك أو جهّز طلبك المسبق، أو مرّ علينا مباشرة في الرياض.</p>
+    <div class="hero__cta reveal" data-d="3">
+      <a class="btn btn--primary" href="#reserve">احجز / اطلب الآن
+        <span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></span>
+      </a>
+      <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener">الموقع على الخريطة</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="brand" href="#top">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1F1814"/>
+          <path d="M14 27c0-9 8-15 18-15s18 6 18 15Z" fill="#E8852A"/>
+          <path d="M13 30c3-2.4 5 1 8-1s5 1 8-1 5 1 8-1 5 1 8-1 4 1.6 6 .4v3H13Z" fill="#6FA84B"/>
+          <rect x="13" y="33" width="38" height="7" rx="3.5" fill="#7A3E22"/>
+          <path d="M14 40h36l-6 5H20Z" fill="#F2B233"/>
+          <path d="M15 46h34c0 5-7 8-17 8s-17-3-17-8Z" fill="#C9701F"/>
+        </svg>
+        <span class="brand__txt"><b>فُل أوف برقر</b><span>FULL OF BURGER</span></span>
+      </a>
+      <p>برقر جورميه في الرياض. لحم طازج، صوصات خاصة، وتجربة تستحق الزيارة. <b style="color:var(--gold)">Not your average burger.</b></p>
+      <div class="footer__social">
+        <a href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener" aria-label="الموقع على خرائط قوقل">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </a>
+        <a href="#reserve" aria-label="احجز أو اطلب">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h4>تصفّح</h4>
+      <ul>
+        <li><a href="#menu">القائمة</a></li>
+        <li><a href="#story">قصتنا</a></li>
+        <li><a href="#gallery">المعرض</a></li>
+        <li><a href="#reserve">احجز / اطلب</a></li>
+        <li><a href="#location">الموقع</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>تواصل</h4>
+      <ul>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener">خرائط قوقل</a></li>
+        <li><a href="#reserve">نموذج الحجز / الطلب</a></li>
+        <li><span style="color:var(--ink-dim)">تابعنا — تُضاف الروابط عند التسليم</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bar">
+    <span>© <span id="year">2026</span> FULL OF BURGER — جميع الحقوق محفوظة.</span>
+    <span>تصميم بواسطة استوديو وَقْع</span>
+  </div>
+</footer>
+
+<!-- floating FABs -->
+<div class="fabs">
+  <a class="fab fab--maps" href="https://www.google.com/maps/search/?api=1&query=FULL%20OF%20BURGER%20Riyadh" target="_blank" rel="noopener" aria-label="الموقع على خرائط قوقل">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+  </a>
+  <button class="fab fab--top" id="toTop" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+</div>
+
+<!-- toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+  <div><b id="toastTitle">تم استلام طلبك (عرض تجريبي)</b><span id="toastMsg"></span></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

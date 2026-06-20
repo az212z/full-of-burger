@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FULL OF BURGER">
+  <rect width="64" height="64" rx="14" fill="#141210"/>
+  <!-- top bun -->
+  <path d="M14 27c0-9 8-15 18-15s18 6 18 15Z" fill="#E8852A"/>
+  <circle cx="26" cy="20" r="1.4" fill="#FBE8C8"/>
+  <circle cx="33" cy="17.5" r="1.4" fill="#FBE8C8"/>
+  <circle cx="40" cy="20" r="1.4" fill="#FBE8C8"/>
+  <!-- lettuce -->
+  <path d="M13 30c3-2.4 5 1 8-1s5 1 8-1 5 1 8-1 5 1 8-1 4 1.6 6 .4v3H13Z" fill="#6FA84B"/>
+  <!-- patty -->
+  <rect x="13" y="33" width="38" height="7" rx="3.5" fill="#7A3E22"/>
+  <!-- cheese -->
+  <path d="M14 40h36l-6 5H20Z" fill="#F2B233"/>
+  <!-- bottom bun -->
+  <path d="M15 46h34c0 5-7 8-17 8s-17-3-17-8Z" fill="#D9772492"/>
+  <path d="M15 46h34c0 5-7 8-17 8s-17-3-17-8Z" fill="#C9701F"/>
+</svg>
